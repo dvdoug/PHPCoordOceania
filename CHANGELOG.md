@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+### Added
+- Grid files for Guam
 
 ## [1.7.1] - 2026-11-30
 ### Changed
